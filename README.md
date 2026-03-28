@@ -1,6 +1,8 @@
-# endless-quests backend
+# suffering-platform
 
-ASP.NET Minimal API без EF. Хранение — PostgreSQL, доступ к данным — `Dapper + Npgsql`, авторизация — JWT + refresh token.
+Основной backend UpHuman. Отвечает за пользователей, персонажа, навыки, квесты, прогрессию и базовую игровую логику.
+
+Стек: ASP.NET Minimal API без EF, PostgreSQL, доступ к данным — `Dapper + Npgsql`, авторизация — JWT + refresh token.
 
 ## Что внутри
 
